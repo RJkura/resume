@@ -1,0 +1,138 @@
+/* Base Styling */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+  color: #333;
+  background-color: rgba(173, 216, 230, 0.2); /* Subtle light blue */
+}
+
+/* Headings */
+h1, h2 {
+  color: #2c3e50;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+.tagline {
+  font-size: 16px;
+  color: #555;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 22px;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 5px;
+  margin-top: 40px;
+}
+
+/* Contact Info */
+.contact-info {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+  text-align: center;
+  font-size: 14px;
+}
+
+.contact-info li {
+  margin: 2px 0;
+}
+
+/* Sections */
+.section {
+  margin-bottom: 30px;
+}
+
+/* Lists */
+ul {
+  padding-left: 20px;
+}
+
+/* Links */
+a {
+  color: #2980b9;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Forms */
+form {
+  background-color: #f9f9f9;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+form textarea {
+  resize: vertical;
+}
+
+/* Buttons */
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #2c3e50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #34495e;
+}
+
+.resume-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-content {
+  flex: 1;
+}
+
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #2c3e50;
+}
+
+/*Add spacing for individual list items in Skills and Projects */
+.section ul li {
+  margin-bottom: 3px;
+}
